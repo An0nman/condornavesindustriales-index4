@@ -1,0 +1,1341 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Naves Industriales en Argentina por Región y Sector | Mapa Productivo 2026</title>
+<meta name="description" content="Análisis regional y sectorial de la construcción de naves industriales en Argentina: provincias, climas, industrias en expansión y consideraciones técnicas por zona productiva.">
+<meta name="keywords" content="naves industriales Argentina, construcción de naves industriales, galpones industriales, estructuras metálicas, centros logísticos construcción, estructuras y envolventes industriales">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Condor Naves">
+<meta property="og:title" content="Naves Industriales en Argentina por Región y Sector">
+<meta property="og:description" content="Mapa productivo de la construcción de naves industriales en Argentina: análisis por región, sector industrial y consideraciones climáticas locales.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_AR">
+<link rel="canonical" href="https://condornavesindustriales.com.ar/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Manrope:wght@300;400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Naves Industriales en Argentina: Análisis Regional y Sectorial",
+  "description": "Mapa productivo de la construcción de naves industriales en Argentina por región geográfica, sector industrial y consideraciones climáticas locales.",
+  "inLanguage": "es-AR",
+  "datePublished": "2026-04-04",
+  "dateModified": "2026-04-04",
+  "wordCount": 1420,
+  "author": {
+    "@type": "Organization",
+    "name": "Condor Naves",
+    "url": "https://condornavesindustriales.com.ar/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Condor Naves",
+    "url": "https://condornavesindustriales.com.ar/",
+    "areaServed": [
+      { "@type": "Place", "name": "Buenos Aires" },
+      { "@type": "Place", "name": "Córdoba" },
+      { "@type": "Place", "name": "Santa Fe" },
+      { "@type": "Place", "name": "Mendoza" },
+      { "@type": "Place", "name": "Patagonia" }
+    ]
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://condornavesindustriales.com.ar/"
+  },
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Argentina"
+  }
+}
+</script>
+
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --bg: #F1EEE2;
+  --bg-alt: #E8E3D2;
+  --ink: #0E0E10;
+  --ink-soft: #2A2A30;
+  --muted: #696A6E;
+  --blue: #1E3F8E;
+  --blue-deep: #15306F;
+  --blue-light: #DEE5F4;
+  --yellow: #F0B829;
+  --yellow-soft: #FBEFC9;
+  --line: #0E0E10;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Manrope', -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+  font-size: 16px;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 36px;
+  position: relative;
+  z-index: 2;
+}
+
+/* === HEADER === */
+header {
+  padding: 22px 0;
+  border-bottom: 2px solid var(--ink);
+  background: var(--bg);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.brand-mark {
+  width: 40px;
+  height: 40px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.brand-mark .circle {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--yellow);
+  top: 0;
+  left: 0;
+}
+
+.brand-mark .square {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  background: var(--blue);
+  bottom: 0;
+  right: 0;
+}
+
+.brand-name {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 20px;
+  letter-spacing: -0.5px;
+}
+
+.header-nav {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+
+.header-link {
+  font-family: 'DM Mono', monospace;
+  font-size: 11.5px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.header-link:hover { color: var(--blue); }
+
+.header-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  background: var(--blue);
+  color: var(--bg);
+  border-radius: 100px;
+  font-family: 'DM Mono', monospace;
+  font-size: 10.5px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* === HERO === */
+.hero {
+  padding: 80px 0 100px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-deco {
+  position: absolute;
+  top: 60px;
+  right: 5%;
+  width: 380px;
+  height: 380px;
+  z-index: 1;
+}
+
+.hero-deco svg { width: 100%; height: 100%; }
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 60px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 32px;
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--blue);
+}
+
+.hero-tag .dot {
+  width: 10px;
+  height: 10px;
+  background: var(--yellow);
+  border: 2px solid var(--blue);
+  border-radius: 50%;
+}
+
+h1 {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: clamp(48px, 7vw, 96px);
+  line-height: 0.95;
+  letter-spacing: -2.5px;
+  color: var(--ink);
+  margin-bottom: 32px;
+}
+
+h1 .blue { color: var(--blue); }
+h1 .highlight {
+  position: relative;
+  display: inline-block;
+}
+h1 .highlight::after {
+  content: '';
+  position: absolute;
+  bottom: 6px;
+  left: -4px;
+  right: -4px;
+  height: 18px;
+  background: var(--yellow);
+  z-index: -1;
+}
+
+.hero-lead {
+  font-size: 19px;
+  color: var(--ink-soft);
+  line-height: 1.55;
+  max-width: 55ch;
+  margin-bottom: 38px;
+}
+
+.hero-lead strong { color: var(--ink); font-weight: 600; }
+
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* === HERO SIDEBAR === */
+.hero-sidebar {
+  position: relative;
+  z-index: 2;
+  align-self: end;
+}
+
+.fact-card {
+  background: var(--yellow);
+  border: 2px solid var(--ink);
+  padding: 28px 26px;
+  margin-bottom: 16px;
+  transform: rotate(-1deg);
+  transition: transform 0.3s ease;
+}
+
+.fact-card:hover { transform: rotate(0deg); }
+
+.fact-card.blue {
+  background: var(--blue);
+  color: var(--bg);
+  transform: rotate(1.5deg);
+}
+
+.fact-num {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 56px;
+  line-height: 0.9;
+  letter-spacing: -2px;
+  margin-bottom: 8px;
+}
+
+.fact-text {
+  font-family: 'DM Mono', monospace;
+  font-size: 11.5px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  line-height: 1.4;
+}
+
+/* === BUTTONS === */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 28px;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 2px solid var(--ink);
+  background: var(--ink);
+  color: var(--bg);
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--blue);
+  border-color: var(--blue);
+  transform: translate(-3px, -3px);
+  box-shadow: 5px 5px 0 var(--yellow);
+}
+
+.btn-light {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.btn-light:hover {
+  background: var(--yellow);
+  border-color: var(--ink);
+  color: var(--ink);
+  box-shadow: 5px 5px 0 var(--blue);
+}
+
+.btn-blue {
+  background: var(--blue);
+  border-color: var(--blue);
+}
+
+.btn-blue:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+  box-shadow: 5px 5px 0 var(--yellow);
+}
+
+.btn-arrow { font-family: 'DM Mono', monospace; font-size: 14px; }
+
+/* === SECTION TITLE === */
+.section-title {
+  display: grid;
+  grid-template-columns: 100px 1fr auto;
+  gap: 30px;
+  align-items: end;
+  margin-bottom: 50px;
+  padding-bottom: 22px;
+  border-bottom: 2px solid var(--ink);
+}
+
+.section-num {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 84px;
+  line-height: 0.85;
+  letter-spacing: -3px;
+  color: var(--blue);
+}
+
+h2 {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: clamp(32px, 4vw, 52px);
+  line-height: 1;
+  letter-spacing: -1.5px;
+  color: var(--ink);
+}
+
+.section-meta {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding-bottom: 8px;
+}
+
+/* === INTRO === */
+.intro {
+  padding: 70px 0;
+  border-top: 2px solid var(--ink);
+  background: var(--yellow-soft);
+  position: relative;
+}
+
+.intro::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 10%;
+  width: 100px;
+  height: 100px;
+  background: var(--blue);
+  transform: translateY(50%);
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 70px;
+  align-items: start;
+  position: relative;
+  z-index: 2;
+}
+
+.intro h2 { margin-bottom: 22px; }
+.intro h2 .underline {
+  display: inline-block;
+  border-bottom: 6px solid var(--blue);
+  padding-bottom: 2px;
+}
+
+.intro-body p {
+  font-size: 17.5px;
+  line-height: 1.7;
+  color: var(--ink);
+  margin-bottom: 20px;
+}
+
+.intro-body p:last-child { margin-bottom: 0; }
+.intro-body strong { font-weight: 600; }
+
+/* === SECTORS === */
+.sectors-section {
+  padding: 100px 0 80px;
+}
+
+.sectors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  border: 2px solid var(--ink);
+}
+
+.sector-card {
+  padding: 38px 30px;
+  border-right: 2px solid var(--ink);
+  border-bottom: 2px solid var(--ink);
+  background: var(--bg);
+  transition: background 0.25s ease;
+  position: relative;
+}
+
+.sector-card:hover { background: var(--yellow-soft); }
+.sector-card:nth-child(3n) { border-right: none; }
+.sector-card:nth-last-child(-n+3) { border-bottom: none; }
+
+.sector-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: var(--blue);
+  color: var(--bg);
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 18px;
+  border-radius: 50%;
+  margin-bottom: 22px;
+}
+
+.sector-card:nth-child(even) .sector-number {
+  background: var(--yellow);
+  color: var(--ink);
+}
+
+.sector-card h3 {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: -0.5px;
+  color: var(--ink);
+  margin-bottom: 12px;
+  line-height: 1.1;
+}
+
+.sector-card p {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  margin-bottom: 18px;
+}
+
+.sector-card strong { color: var(--ink); font-weight: 600; }
+
+.sector-needs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-top: 14px;
+  border-top: 1px dashed var(--ink);
+}
+
+.need-tag {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 4px 8px;
+  background: var(--bg-alt);
+  color: var(--ink-soft);
+  border: 1px solid var(--ink);
+}
+
+/* === REGIONS === */
+.regions-section {
+  padding: 100px 0 80px;
+  background: var(--blue);
+  color: var(--bg);
+  position: relative;
+  overflow: hidden;
+}
+
+.regions-section::before {
+  content: '';
+  position: absolute;
+  top: -200px;
+  right: -150px;
+  width: 500px;
+  height: 500px;
+  background: var(--blue-deep);
+  border-radius: 50%;
+  opacity: 0.5;
+}
+
+.regions-section .section-title {
+  border-bottom-color: var(--bg);
+}
+
+.regions-section .section-num { color: var(--yellow); }
+.regions-section h2 { color: var(--bg); }
+.regions-section .section-meta { color: rgba(241,238,226,0.5); }
+
+.regions-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.region-card {
+  background: var(--bg);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  padding: 32px 30px;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.region-card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 6px 6px 0 var(--yellow);
+}
+
+.region-card.featured {
+  background: var(--yellow);
+}
+
+.region-tag {
+  display: inline-block;
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin-bottom: 14px;
+  font-weight: 700;
+}
+
+.region-card.featured .region-tag { color: var(--ink); }
+
+.region-name {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 28px;
+  letter-spacing: -1px;
+  margin-bottom: 4px;
+  line-height: 1;
+}
+
+.region-provinces {
+  font-family: 'DM Mono', monospace;
+  font-size: 11.5px;
+  letter-spacing: 0.5px;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.region-card.featured .region-provinces { color: var(--ink-soft); }
+
+.region-desc {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  margin-bottom: 16px;
+}
+
+.region-card.featured .region-desc { color: var(--ink); }
+
+.region-industries {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--blue);
+  padding-top: 14px;
+  border-top: 2px solid var(--ink);
+  font-weight: 700;
+}
+
+.region-card.featured .region-industries { color: var(--ink); }
+
+/* === CLIMATE === */
+.climate-section {
+  padding: 100px 0 80px;
+}
+
+.climate-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+.climate-intro p {
+  font-size: 17px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+  margin-bottom: 18px;
+}
+
+.climate-intro strong { color: var(--ink); font-weight: 600; }
+
+.climate-list { display: grid; gap: 14px; }
+
+.climate-item {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 24px;
+  padding: 22px 24px;
+  background: var(--bg);
+  border: 2px solid var(--ink);
+  align-items: start;
+  transition: all 0.2s ease;
+}
+
+.climate-item:hover {
+  background: var(--blue-light);
+  transform: translateX(4px);
+}
+
+.climate-zone {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 34px;
+  color: var(--blue);
+  line-height: 0.9;
+  letter-spacing: -1px;
+}
+
+.climate-info h4 {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 17px;
+  margin-bottom: 6px;
+  color: var(--ink);
+}
+
+.climate-info p {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+
+/* === EXPERTISE + BACKLINK === */
+.expertise-section {
+  padding: 90px 0;
+  background: var(--ink);
+  color: var(--bg);
+  position: relative;
+  overflow: hidden;
+}
+
+.expertise-section::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: -80px;
+  width: 200px;
+  height: 200px;
+  background: var(--yellow);
+  transform: translateY(-50%);
+  border-radius: 50%;
+  opacity: 0.15;
+}
+
+.expertise-section::after {
+  content: '';
+  position: absolute;
+  bottom: -100px;
+  right: -50px;
+  width: 280px;
+  height: 280px;
+  border: 2px solid var(--yellow);
+  border-radius: 50%;
+  opacity: 0.25;
+}
+
+.expertise-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 70px;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.expertise-side .section-num { color: var(--yellow); font-size: 100px; }
+
+.expertise-section h2 {
+  color: var(--bg);
+  margin-top: 12px;
+  font-size: clamp(36px, 4.5vw, 60px);
+}
+
+.expertise-section h2 .yellow {
+  background: var(--yellow);
+  color: var(--ink);
+  padding: 0 10px;
+  display: inline-block;
+}
+
+.expertise-text p {
+  font-size: 17px;
+  line-height: 1.7;
+  color: rgba(241,238,226,0.85);
+  margin-bottom: 22px;
+}
+
+.expertise-text p:last-child { margin-bottom: 0; }
+
+.expertise-link {
+  color: var(--yellow);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--yellow);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  transition: all 0.2s ease;
+}
+
+.expertise-link:hover {
+  background: var(--yellow);
+  color: var(--ink);
+  text-decoration-color: var(--ink);
+}
+
+.expertise-cta {
+  margin-top: 30px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* === FINAL CTA === */
+.final-cta {
+  padding: 110px 0;
+  text-align: center;
+  background: var(--yellow);
+  border-top: 2px solid var(--ink);
+  border-bottom: 2px solid var(--ink);
+  position: relative;
+  overflow: hidden;
+}
+
+.final-cta::before, .final-cta::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.final-cta::before {
+  top: -50px;
+  left: -50px;
+  width: 200px;
+  height: 200px;
+  background: var(--blue);
+  opacity: 0.12;
+}
+
+.final-cta::after {
+  bottom: -80px;
+  right: -80px;
+  width: 280px;
+  height: 280px;
+  border: 3px solid var(--ink);
+  opacity: 0.3;
+}
+
+.final-cta-inner { position: relative; z-index: 2; }
+
+.final-cta-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--ink);
+  color: var(--bg);
+  padding: 8px 16px;
+  border-radius: 100px;
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 28px;
+}
+
+.final-cta h2 {
+  font-size: clamp(40px, 6vw, 80px);
+  max-width: 20ch;
+  margin: 0 auto 24px;
+  line-height: 0.95;
+}
+
+.final-cta h2 .stroke {
+  -webkit-text-stroke: 2.5px var(--ink);
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.final-cta p {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--ink);
+  max-width: 52ch;
+  margin: 0 auto 38px;
+}
+
+.final-cta-btns {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* === FOOTER === */
+footer {
+  background: var(--ink);
+  color: var(--bg);
+  padding: 60px 0 28px;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 40px;
+  padding-bottom: 38px;
+  border-bottom: 1px solid rgba(241,238,226,0.15);
+}
+
+.footer-brand p {
+  font-size: 14.5px;
+  color: rgba(241,238,226,0.6);
+  margin-top: 18px;
+  max-width: 38ch;
+  line-height: 1.6;
+}
+
+.footer-col h5 {
+  font-family: 'DM Mono', monospace;
+  font-size: 10.5px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--yellow);
+  margin-bottom: 18px;
+  font-weight: 700;
+}
+
+.footer-col a {
+  display: block;
+  color: var(--bg);
+  text-decoration: none;
+  font-size: 14.5px;
+  margin-bottom: 11px;
+  transition: color 0.2s ease;
+}
+
+.footer-col a:hover { color: var(--yellow); }
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 24px;
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: rgba(241,238,226,0.45);
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 900px) {
+  .container { padding: 0 22px; }
+  .hero { padding: 50px 0 60px; }
+  .hero-deco { display: none; }
+  .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+  .intro, .sectors-section, .regions-section, .climate-section, .expertise-section { padding: 60px 0; }
+  .final-cta { padding: 70px 0; }
+  .intro-grid, .climate-grid, .expertise-grid { grid-template-columns: 1fr; gap: 30px; }
+  .sectors-grid { grid-template-columns: 1fr; }
+  .sector-card { border-right: none; }
+  .sector-card:not(:last-child) { border-bottom: 2px solid var(--ink); }
+  .regions-grid { grid-template-columns: 1fr; }
+  .section-title { grid-template-columns: 70px 1fr; gap: 20px; }
+  .section-meta { grid-column: 1 / -1; padding-bottom: 0; padding-top: 12px; }
+  .section-num { font-size: 60px; }
+  .footer-top { grid-template-columns: 1fr; gap: 30px; }
+  .footer-bottom { flex-direction: column; gap: 8px; }
+  .header-nav .header-link { display: none; }
+  .climate-item { grid-template-columns: 60px 1fr; gap: 16px; padding: 18px; }
+  .climate-zone { font-size: 26px; }
+  .fact-num { font-size: 44px; }
+}
+
+/* === ANIMATIONS === */
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(2deg); }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.hero-deco svg .shape-1 { animation: float 6s ease-in-out infinite; transform-origin: center; }
+.hero-deco svg .shape-2 { animation: spin 30s linear infinite; transform-origin: center; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hero-tag, h1, .hero-lead, .hero-actions {
+  animation: fadeIn 0.8s ease backwards;
+}
+h1 { animation-delay: 0.1s; }
+.hero-lead { animation-delay: 0.25s; }
+.hero-actions { animation-delay: 0.4s; }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="container">
+    <div class="header-inner">
+      <a href="https://condornavesindustriales.com.ar/" class="brand">
+        <div class="brand-mark">
+          <span class="circle"></span>
+          <span class="square"></span>
+        </div>
+        <span class="brand-name">Condor Naves</span>
+      </a>
+      <div class="header-nav">
+        <a href="https://condornavesindustriales.com.ar/" class="header-link">Inicio</a>
+        <a href="https://condornavesindustriales.com.ar/" class="header-link">Servicios</a>
+        <span class="header-badge">● Edición 2026</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-deco">
+    <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+      <circle class="shape-2" cx="200" cy="200" r="180" fill="none" stroke="#1E3F8E" stroke-width="2" stroke-dasharray="8 8"/>
+      <circle class="shape-1" cx="120" cy="120" r="70" fill="#F0B829"/>
+      <rect class="shape-1" x="200" y="180" width="120" height="120" fill="#1E3F8E"/>
+      <circle cx="280" cy="100" r="30" fill="none" stroke="#0E0E10" stroke-width="3"/>
+      <line x1="40" y1="280" x2="160" y2="280" stroke="#0E0E10" stroke-width="3"/>
+      <line x1="40" y1="290" x2="120" y2="290" stroke="#0E0E10" stroke-width="3"/>
+    </svg>
+  </div>
+
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-tag">
+          <span class="dot"></span>
+          Mapa Productivo · Argentina 2026
+        </div>
+        <h1>El <span class="highlight">mapa</span> de las <span class="blue">naves</span> industriales en Argentina</h1>
+        <p class="hero-lead">Cada región argentina y cada sector productivo plantea exigencias propias para la <strong>construcción de naves industriales</strong>. Un análisis del territorio, los climas y las industrias que están definiendo la nueva geografía industrial del país.</p>
+        <div class="hero-actions">
+          <a href="https://condornavesindustriales.com.ar/" class="btn">
+            Cotizar mi proyecto <span class="btn-arrow">→</span>
+          </a>
+          <a href="#regiones" class="btn btn-light">
+            Ver regiones <span class="btn-arrow">↓</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-sidebar">
+        <div class="fact-card">
+          <div class="fact-num">23</div>
+          <div class="fact-text">Provincias con<br>demanda industrial activa</div>
+        </div>
+        <div class="fact-card blue">
+          <div class="fact-num">6</div>
+          <div class="fact-text">Regiones productivas<br>con perfiles propios</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="intro">
+  <div class="container">
+    <div class="intro-grid">
+      <div>
+        <div class="section-meta" style="margin-bottom: 14px;">/ Introducción</div>
+        <h2>Argentina no es <span class="underline">un solo mercado</span> industrial.</h2>
+      </div>
+      <div class="intro-body">
+        <p>Pensar la <strong>construcción naves industriales</strong> como un servicio homogéneo a escala nacional es un error frecuente. El país combina ecosistemas productivos muy distintos: el corredor logístico que rodea Buenos Aires, el cinturón agroindustrial de la pampa húmeda, los polos vitivinícolas de Cuyo, la agroindustria del norte y los frigoríficos patagónicos plantean exigencias técnicas que difícilmente se resuelven con la misma solución.</p>
+        <p>Las <strong>naves industriales Argentina</strong> bien proyectadas reflejan esta diversidad: incorporan el clima local, las distancias logísticas, la disponibilidad de mano de obra calificada y la normativa municipal específica. Una nave construida con criterio porteño en San Salvador de Jujuy difícilmente rinde lo esperado, y viceversa.</p>
+        <p>Este recorrido propone un mapa práctico: qué sectores impulsan hoy la demanda, qué regiones concentran proyectos, y qué adaptaciones técnicas exige cada zona climática del país.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTORS -->
+<section class="sectors-section" id="sectores">
+  <div class="container">
+    <div class="section-title">
+      <div class="section-num">01</div>
+      <h2>Sectores que<br>impulsan la demanda</h2>
+      <div class="section-meta">6 industrias clave</div>
+    </div>
+
+    <div class="sectors-grid">
+      <div class="sector-card">
+        <div class="sector-number">01</div>
+        <h3>Logística y e-commerce</h3>
+        <p>El sector más dinámico desde 2020. La <strong>centros logísticos construcción</strong> creció en superficie y sofisticación: cross-docking, picking automatizado, racks de gran altura.</p>
+        <div class="sector-needs">
+          <span class="need-tag">Luces 30m+</span>
+          <span class="need-tag">Altura 12m</span>
+          <span class="need-tag">Muelles</span>
+        </div>
+      </div>
+      <div class="sector-card">
+        <div class="sector-number">02</div>
+        <h3>Alimentos y bebidas</h3>
+        <p>Plantas de procesamiento, depósitos refrigerados, líneas de envasado. Demanda paneles aislantes, pisos sanitarios y trazabilidad de materiales constructivos.</p>
+        <div class="sector-needs">
+          <span class="need-tag">Aislación</span>
+          <span class="need-tag">Pisos sanitarios</span>
+          <span class="need-tag">Ventilación</span>
+        </div>
+      </div>
+      <div class="sector-card">
+        <div class="sector-number">03</div>
+        <h3>Agroindustria</h3>
+        <p>Acopio, acondicionamiento, secado y procesamiento de granos. Requiere resistencia a ambientes corrosivos, ventilación adecuada y dimensiones para maquinaria de gran porte.</p>
+        <div class="sector-needs">
+          <span class="need-tag">Corrosión</span>
+          <span class="need-tag">Maquinaria pesada</span>
+          <span class="need-tag">Silos</span>
+        </div>
+      </div>
+      <div class="sector-card">
+        <div class="sector-number">04</div>
+        <h3>Metalmecánica</h3>
+        <p>Talleres de fabricación, ensamblaje y mantenimiento. Demandan puentes grúa, ventilación de humos de soldadura y áreas técnicas con servicios concentrados.</p>
+        <div class="sector-needs">
+          <span class="need-tag">Puentes grúa</span>
+          <span class="need-tag">Extracción</span>
+          <span class="need-tag">Servicios</span>
+        </div>
+      </div>
+      <div class="sector-card">
+        <div class="sector-number">05</div>
+        <h3>Química y plásticos</h3>
+        <p>Procesos sensibles a temperatura, normativa de seguridad estricta y requerimientos de contención. Pisos químico-resistentes y sistemas contra incendio reforzados.</p>
+        <div class="sector-needs">
+          <span class="need-tag">Seguridad</span>
+          <span class="need-tag">Contención</span>
+          <span class="need-tag">Pisos químicos</span>
+        </div>
+      </div>
+      <div class="sector-card">
+        <div class="sector-number">06</div>
+        <h3>Comercio mayorista</h3>
+        <p>Los <strong>galpones industriales</strong> destinados a distribución mayorista priorizan superficie útil, accesos vehiculares y ventilación natural. Estructura simple, optimización de costo por m².</p>
+        <div class="sector-needs">
+          <span class="need-tag">Superficie útil</span>
+          <span class="need-tag">Accesos</span>
+          <span class="need-tag">Modular</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REGIONS -->
+<section class="regions-section" id="regiones">
+  <div class="container">
+    <div class="section-title">
+      <div class="section-num">02</div>
+      <h2>Regiones productivas<br>de Argentina</h2>
+      <div class="section-meta">6 zonas / perfiles</div>
+    </div>
+
+    <div class="regions-grid">
+      <div class="region-card featured">
+        <div class="region-tag">/ Región líder</div>
+        <div class="region-name">Pampa Húmeda</div>
+        <div class="region-provinces">Buenos Aires · Santa Fe · Córdoba · Entre Ríos</div>
+        <p class="region-desc">Concentra la mayor demanda nacional de <strong>desarrollo y construcción de naves industriales</strong>. Corredores logísticos en torno a la Ciudad de Buenos Aires, polos industriales en Rosario y Córdoba, y agroindustria en todo el territorio.</p>
+        <div class="region-industries">→ Logística · Agro · Manufactura · Alimentos</div>
+      </div>
+
+      <div class="region-card">
+        <div class="region-tag">/ Foresto-industrial</div>
+        <div class="region-name">Litoral Norte</div>
+        <div class="region-provinces">Misiones · Corrientes · Chaco · Formosa</div>
+        <p class="region-desc">Procesamiento de productos forestales, industria celulósica y algodonera. Clima subtropical exige envolventes con buena ventilación y aislación térmica para reducir temperatura interior.</p>
+        <div class="region-industries">→ Forestal · Celulosa · Algodón · Yerba</div>
+      </div>
+
+      <div class="region-card">
+        <div class="region-tag">/ Agroindustrial</div>
+        <div class="region-name">NOA</div>
+        <div class="region-provinces">Tucumán · Salta · Jujuy · Catamarca · Santiago del Estero</div>
+        <p class="region-desc">Industria azucarera, tabaco, citricultura, minería en expansión. Las naves combinan procesamiento agroindustrial con requerimientos de minería en zonas precordilleranas.</p>
+        <div class="region-industries">→ Azúcar · Tabaco · Cítricos · Minería</div>
+      </div>
+
+      <div class="region-card">
+        <div class="region-tag">/ Vitivinícola</div>
+        <div class="region-name">Cuyo</div>
+        <div class="region-provinces">Mendoza · San Juan · San Luis</div>
+        <p class="region-desc">Bodegas, plantas de procesamiento de uva, fraccionamiento. Adicionalmente polo industrial en San Luis con manufactura diversa. Clima árido con amplitud térmica y consideración sísmica.</p>
+        <div class="region-industries">→ Vino · Olivícola · Manufactura</div>
+      </div>
+
+      <div class="region-card">
+        <div class="region-tag">/ Petrolera</div>
+        <div class="region-name">Patagonia Norte</div>
+        <div class="region-provinces">Neuquén · Río Negro · La Pampa</div>
+        <p class="region-desc">Naves de servicio para Vaca Muerta, frutícolas en alto valle, frigoríficos. Demanda alta calidad estructural por vientos patagónicos sostenidos que condicionan el cálculo de cargas.</p>
+        <div class="region-industries">→ Petróleo · Fruticultura · Frigoríficos</div>
+      </div>
+
+      <div class="region-card">
+        <div class="region-tag">/ Pesquero</div>
+        <div class="region-name">Patagonia Sur</div>
+        <div class="region-provinces">Chubut · Santa Cruz · Tierra del Fuego</div>
+        <p class="region-desc">Procesamiento pesquero, frigoríficos de cordero, industria lanera. Las <strong>estructuras y envolventes industriales</strong> deben resistir vientos severos, bajas temperaturas y ambientes salinos.</p>
+        <div class="region-industries">→ Pesca · Lana · Frigoríficos · Energía</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLIMATE -->
+<section class="climate-section">
+  <div class="container">
+    <div class="section-title">
+      <div class="section-num">03</div>
+      <h2>Adaptaciones<br>según el clima</h2>
+      <div class="section-meta">4 zonas climáticas</div>
+    </div>
+
+    <div class="climate-grid">
+      <div class="climate-intro">
+        <p>El clima local condiciona decisiones técnicas centrales en cualquier proyecto industrial: cálculo de cargas de viento, espesor de aislaciones, sistemas de ventilación, tratamientos anticorrosivos y dimensionado de desagües pluviales.</p>
+        <p>Las <strong>estructuras metálicas</strong> son particularmente sensibles al clima por dos motivos: las cargas de viento dimensionan el peso de los pórticos, y la corrosión depende fuertemente de humedad y agentes salinos del aire.</p>
+        <p>Cada zona climática argentina exige adaptaciones específicas que no son intercambiables. Una nave proyectada para clima templado pampeano no es trasladable sin ajustes a Patagonia o al NOA.</p>
+      </div>
+
+      <div class="climate-list">
+        <div class="climate-item">
+          <div class="climate-zone">01</div>
+          <div class="climate-info">
+            <h4>Templado pampeano</h4>
+            <p>Base de cálculo más común. Cargas de viento moderadas, humedad media. Tratamientos anticorrosivos estándar suelen ser suficientes en interior del país.</p>
+          </div>
+        </div>
+        <div class="climate-item">
+          <div class="climate-zone">02</div>
+          <div class="climate-info">
+            <h4>Subtropical (Litoral / NEA)</h4>
+            <p>Alta humedad sostenida. Demanda galvanizado en caliente o esquemas anticorrosivos reforzados. Ventilación natural cruzada como prioridad de envolvente.</p>
+          </div>
+        </div>
+        <div class="climate-item">
+          <div class="climate-zone">03</div>
+          <div class="climate-info">
+            <h4>Árido (Cuyo / NOA)</h4>
+            <p>Amplitudes térmicas elevadas día/noche. Aislación térmica como prioridad. En zonas precordilleranas se incorpora cálculo sísmico adicional según reglamento INPRES-CIRSOC.</p>
+          </div>
+        </div>
+        <div class="climate-item">
+          <div class="climate-zone">04</div>
+          <div class="climate-info">
+            <h4>Patagónico</h4>
+            <p>Vientos extremos sostenidos. El cálculo de cargas de viento puede duplicar el peso estructural respecto a Buenos Aires. Aislación reforzada y fijaciones de cubierta especiales.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERTISE + BACKLINK -->
+<section class="expertise-section">
+  <div class="container">
+    <div class="expertise-grid">
+      <div class="expertise-side">
+        <div class="section-num">04</div>
+        <h2>Construir con <span class="yellow">criterio local</span></h2>
+      </div>
+
+      <div class="expertise-text">
+        <p>Construir una nave industrial en Argentina no es trasladar una solución genérica al terreno. Cada región impone variables propias: el viento patagónico no es el viento pampeano, la humedad litoraleña no es la humedad mendocina, y la sismicidad cuyana exige cálculos que no aparecen en Buenos Aires.</p>
+        <p>Por eso elegir una empresa con experiencia documentada en <a href="https://condornavesindustriales.com.ar/" class="expertise-link" title="Naves Industriales en Argentina">Naves Industriales en Argentina</a> resulta determinante. El conocimiento del territorio, las normativas provinciales, los proveedores locales de materiales y los climas regionales se traduce en estructuras mejor resueltas, plazos cumplidos y operaciones eficientes durante décadas.</p>
+        <p>La especialización en el contexto argentino es lo que separa una nave promedio de una nave bien construida.</p>
+        <div class="expertise-cta">
+          <a href="https://condornavesindustriales.com.ar/" class="btn">
+            Evaluar mi proyecto <span class="btn-arrow">→</span>
+          </a>
+          <a href="https://condornavesindustriales.com.ar/" class="btn btn-blue">
+            Conocer Condor
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="container">
+    <div class="final-cta-inner">
+      <div class="final-cta-tag">
+        <span style="width: 6px; height: 6px; background: var(--yellow); border-radius: 50%; display: inline-block;"></span>
+        Próximo paso
+      </div>
+      <h2>Pasá de mirar <span class="stroke">el mapa</span> a construir tu nave.</h2>
+      <p>Decinos dónde está tu proyecto, qué actividad va a alojar y qué dimensiones manejás. Te orientamos sobre estructura, envolvente y plazos adecuados a tu región.</p>
+      <div class="final-cta-btns">
+        <a href="https://condornavesindustriales.com.ar/" class="btn">
+          Solicitar evaluación <span class="btn-arrow">→</span>
+        </a>
+        <a href="https://condornavesindustriales.com.ar/" class="btn btn-light">
+          Visitar sitio principal
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="https://condornavesindustriales.com.ar/" class="brand">
+          <div class="brand-mark">
+            <span class="circle" style="background: var(--yellow);"></span>
+            <span class="square" style="background: var(--bg);"></span>
+          </div>
+          <span class="brand-name" style="color: var(--bg);">Condor Naves</span>
+        </a>
+        <p>Construcción de naves industriales en todo el territorio argentino: pampa húmeda, litoral, NOA, Cuyo y Patagonia. Soluciones adaptadas a cada región productiva.</p>
+      </div>
+      <div class="footer-col">
+        <h5>/ Regiones</h5>
+        <a href="#regiones">Pampa Húmeda</a>
+        <a href="#regiones">Litoral</a>
+        <a href="#regiones">NOA / Cuyo</a>
+        <a href="#regiones">Patagonia</a>
+      </div>
+      <div class="footer-col">
+        <h5>/ Sectores</h5>
+        <a href="#sectores">Logística</a>
+        <a href="#sectores">Agroindustria</a>
+        <a href="#sectores">Metalmecánica</a>
+        <a href="#sectores">Alimentos</a>
+      </div>
+      <div class="footer-col">
+        <h5>/ Sitio</h5>
+        <a href="https://condornavesindustriales.com.ar/">Inicio</a>
+        <a href="https://condornavesindustriales.com.ar/">Sobre nosotros</a>
+        <a href="https://condornavesindustriales.com.ar/">Contacto</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Condor Naves · Mapa Productivo Argentina</div>
+      <div>Cobertura nacional · Construcción industrial</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
